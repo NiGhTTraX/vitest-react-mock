@@ -64,7 +64,7 @@
     "react-dom": "~19.3.0",
     "react-mock-component": "~5.0.0",
     "standard-version": "~9.5.0",
-    "strip-ansi": "~7.2.0",
+    "strip-ansi": "~8.0.0",
     "tsdown": "~0.23.0",
     "typescript": "~6.0.0",
     "vite": "~8.4.0",
